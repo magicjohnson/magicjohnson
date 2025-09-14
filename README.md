@@ -1,3 +1,5 @@
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=magicjohnson&label=Profile%20views&color=0e75b6&style=flat" alt="arifmehmood16" /> </p>
+
 ## Hi 👋, I'm Dmitriy Trochshenko
 
 A passionate Senior Backend Developer specializing in Python, Django, and cloud technologies. Enthusiastic about contributing to scalable and innovative software solutions.
