@@ -8,4 +8,4 @@ A passionate Senior Backend Developer specializing in Python, Django, and cloud 
 
 📫 How to reach me dmitriy.trochshenko@gmail.com
 
-📄 Know about my experiences https://www.upwork.com/freelancers/~015e20120e90639c44
+📄 Know about my experiences [here](https://www.upwork.com/freelancers/~015e20120e90639c44)
